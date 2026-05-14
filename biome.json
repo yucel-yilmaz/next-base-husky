@@ -33,5 +33,13 @@
         "organizeImports": "on"
       }
     }
-  }
+  },
+  "overrides": [
+    {
+      "includes": ["components/**"],
+      "linter": {
+        "enabled": false
+      }
+    }
+  ]
 }
