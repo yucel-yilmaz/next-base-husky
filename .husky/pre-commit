@@ -1,2 +1,2 @@
 #!/bin/sh
-npx biome check --staged --write
+pnpx biome check --staged --write
