@@ -1,5 +1,6 @@
 import { betterAuth } from "better-auth";
 import { prismaAdapter } from "better-auth/adapters/prisma";
+import { admin, organization } from "better-auth/plugins";
 import prisma from "./prisma";
 // If your Prisma file is located elsewhere, you can change the path
 
@@ -10,4 +11,5 @@ export const auth = betterAuth({
   emailAndPassword: {
     enabled: true,
   },
+  plugins: [organization(), admin()],
 });
